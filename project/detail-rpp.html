@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Proyek | AI RPP Generator & Tools</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="https://unpkg.com/scrollreveal"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/5.4.2/photoswipe.min.css">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #0f172a; color: #94a3b8; }
+        .mono { font-family: 'Fira Code', monospace; }
+        .glass { background: rgba(30, 41, 59, 0.7); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .accent-border { border-left: 4px solid #8b5cf6; } 
+        .pswp-gallery__item { cursor: zoom-in; }
+        .text-gradient { background: linear-gradient(to right, #a78bfa, #f472b6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    </style>
+</head>
+<body class="selection:bg-violet-500/30">
+
+    <nav class="fixed w-full z-50 glass border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex justify-between items-center">
+            <a href="../projects.html" class="text-sm font-bold text-white hover:text-violet-400 transition flex items-center">
+                <i class="fas fa-chevron-left mr-2"></i> KEMBALI KE ARCHIVE
+            </a>
+            <div class="hidden md:block mono text-[10px] text-slate-500 uppercase tracking-[0.2em]">
+                Educational Intelligence v4.0
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-32 pb-20 px-6">
+        <div class="max-w-4xl mx-auto">
+            
+            <header class="mb-16 reveal">
+                <div class="flex items-center gap-3 mb-6">
+                    <span class="px-3 py-1 bg-violet-500/10 text-violet-400 text-xs font-mono rounded-full border border-violet-500/20">
+                        ARTIFICIAL INTELLIGENCE
+                    </span>
+                    <span class="text-slate-600 text-xs mono">ID: PRJ-2024-AI-RPP</span>
+                </div>
+                <h1 class="text-4xl md:text-6xl font-bold text-white mb-8 leading-tight">
+                    AI Smart Generator <br> <span class="text-gradient italic">& Edu Tools</span>
+                </h1>
+                
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 py-8 border-y border-white/5">
+                    <div>
+                        <p class="text-[10px] uppercase tracking-widest mb-1 text-slate-500">Focus</p>
+                        <p class="text-sm font-bold text-slate-200">Education Tech</p>
+                    </div>
+                    <div>
+                        <p class="text-[10px] uppercase tracking-widest mb-1 text-slate-500">AI Model</p>
+                        <p class="text-sm font-bold text-slate-200">Gemini & GPT-4</p>
+                    </div>
+                    <div>
+                        <p class="text-[10px] uppercase tracking-widest mb-1 text-slate-500">Category</p>
+                        <p class="text-sm font-bold text-slate-200">SaaS Platform</p>
+                    </div>
+                    <div>
+                        <p class="text-[10px] uppercase tracking-widest mb-1 text-slate-500">Dev Year</p>
+                        <p class="text-sm font-bold text-slate-200">2026</p>
+                    </div>
+                </div>
+            </header>
+
+            <section class="mb-20 reveal">
+                <h2 class="text-xl font-bold text-white mb-8 flex items-center">
+                    <i class="fas fa-microchip mr-3 text-violet-500"></i> Dokumentasi Platform
+                </h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-6 gap-4 pswp-gallery" id="rpp-gallery">
+                    <a href="project/rpp/1.png" data-pswp-width="1200" data-pswp-height="800" class="md:col-span-4 pswp-gallery__item group relative overflow-hidden rounded-2xl border border-white/10 bg-slate-800 aspect-video">
+                        <img src="project/rpp/1.png" alt="Main Dashboard AI" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+                            <i class="fas fa-expand text-white text-2xl"></i>
+                        </div>
+                    </a>
+
+                    <a href="project/rpp/2.png" data-pswp-width="1200" data-pswp-height="800" class="md:col-span-2 pswp-gallery__item group relative overflow-hidden rounded-2xl border border-white/10 bg-slate-800 aspect-square md:aspect-auto">
+                        <img src="project/rpp/2.png" alt="AI Chat Interface" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+                            <i class="fas fa-expand text-white text-xl"></i>
+                        </div>
+                    </a>
+
+                    <a href="project/rpp/3.png" data-pswp-width="1200" data-pswp-height="800" class="md:col-span-2 pswp-gallery__item group relative overflow-hidden rounded-2xl border border-white/10 bg-slate-800 aspect-video">
+                        <img src="project/rpp/3.png" alt="Generate RPP Module" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+                            <i class="fas fa-expand text-white text-xl"></i>
+                        </div>
+                    </a>
+
+                    <a href="project/rpp/4.png" data-pswp-width="1200" data-pswp-height="800" class="md:col-span-2 pswp-gallery__item group relative overflow-hidden rounded-2xl border border-white/10 bg-slate-800 aspect-video">
+                        <img src="project/rpp/4.png" alt="Question Card Creator" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+                            <i class="fas fa-expand text-white text-xl"></i>
+                        </div>
+                    </a>
+
+                    <a href="project/rpp/5.png" data-pswp-width="1200" data-pswp-height="800" class="md:col-span-2 pswp-gallery__item group relative overflow-hidden rounded-2xl border border-white/10 bg-slate-800 aspect-video">
+                        <img src="project/rpp/5.png" alt="Converter Tools" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+                            <i class="fas fa-expand text-white text-xl"></i>
+                        </div>
+                    </a>
+
+                    <a href="project/rpp/6.png" data-pswp-width="1200" data-pswp-height="800" class="md:col-span-2 pswp-gallery__item group relative overflow-hidden rounded-2xl border border-white/10 bg-slate-800 aspect-video">
+                        <img src="project/rpp/6.png" alt="Result Export" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+                            <i class="fas fa-expand text-white text-xl"></i>
+                        </div>
+                    </a>
+                </div>
+            </section>
+
+            <section class="mb-20 space-y-12 reveal">
+                <div class="accent-border pl-6">
+                    <h3 class="text-2xl font-bold text-white mb-4">Deskripsi Proyek</h3>
+                    <p class="leading-relaxed text-slate-400">
+                        Platform inovatif yang memanfaatkan kecerdasan buatan (AI) untuk membantu tenaga pendidik mengelola administrasi pembelajaran dengan lebih cepat. Proyek ini menggabungkan integrasi Large Language Models untuk pembuatan konten edukasi otomatis serta toolset produktivitas untuk manajemen file dokumen.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-2xl font-bold text-white mb-6">Fitur Unggulan</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="flex items-start gap-4 p-4 rounded-xl bg-white/5 border border-white/5">
+                            <i class="fas fa-magic text-violet-400 mt-1"></i>
+                            <div>
+                                <h4 class="text-slate-200 font-bold text-sm">Generate RPP Otomatis</h4>
+                                <p class="text-xs text-slate-500 mt-1">Membuat Rencana Pelaksanaan Pembelajaran dalam hitungan detik sesuai kurikulum.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 p-4 rounded-xl bg-white/5 border border-white/5">
+                            <i class="fas fa-robot text-violet-400 mt-1"></i>
+                            <div>
+                                <h4 class="text-slate-200 font-bold text-sm">Smart AI Chat</h4>
+                                <p class="text-xs text-slate-500 mt-1">Asisten pribadi AI untuk konsultasi materi dan metode mengajar kreatif.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 p-4 rounded-xl bg-white/5 border border-white/5">
+                            <i class="fas fa-id-card text-violet-400 mt-1"></i>
+                            <div>
+                                <h4 class="text-slate-200 font-bold text-sm">Pembuat Kartu Soal</h4>
+                                <p class="text-xs text-slate-500 mt-1">Menyusun bank soal dan kartu soal secara sistematis dengan validasi standar.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 p-4 rounded-xl bg-white/5 border border-white/5">
+                            <i class="fas fa-file-pdf text-violet-400 mt-1"></i>
+                            <div>
+                                <h4 class="text-slate-200 font-bold text-sm">Multi-Format Converter</h4>
+                                <p class="text-xs text-slate-500 mt-1">Konversi fleksibel antar format PDF, Word, Image, hingga ekstraksi teks (OCR).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="reveal">
+                <h3 class="text-2xl font-bold text-white mb-8">Intelligence Stack</h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div class="p-4 glass rounded-xl text-center border-white/5">
+                        <i class="fab fa-python text-3xl text-blue-400 mb-3"></i>
+                        <p class="text-xs font-bold text-slate-300">Python AI</p>
+                    </div>
+                    <div class="p-4 glass rounded-xl text-center border-white/5">
+                        <i class="fas fa-brain text-3xl text-pink-400 mb-3"></i>
+                        <p class="text-xs font-bold text-slate-300">LLM API</p>
+                    </div>
+                    <div class="p-4 glass rounded-xl text-center border-white/5">
+                        <i class="fab fa-js-square text-3xl text-yellow-400 mb-3"></i>
+                        <p class="text-xs font-bold text-slate-300">Node.js</p>
+                    </div>
+                    <div class="p-4 glass rounded-xl text-center border-white/5">
+                        <i class="fas fa-file-code text-3xl text-emerald-400 mb-3"></i>
+                        <p class="text-xs font-bold text-slate-300">OCR Tech</p>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="py-16 border-t border-white/5 text-center">
+        <p class="text-xs mono text-slate-600 uppercase tracking-widest mb-4 italic">
+            &copy; 2026 Mohamad Riko. Case Study - Educational AI.
+        </p>
+    </footer>
+
+    <script type="module">
+        import PhotoSwipeLightbox from 'https://cdnjs.cloudflare.com/ajax/libs/photoswipe/5.4.2/photoswipe-lightbox.esm.min.js';
+        const lightbox = new PhotoSwipeLightbox({
+            gallery: '#rpp-gallery',
+            children: 'a',
+            pswpModule: () => import('https://cdnjs.cloudflare.com/ajax/libs/photoswipe/5.4.2/photoswipe.esm.min.js')
+        });
+        lightbox.init();
+    </script>
+
+    <script>
+        ScrollReveal().reveal('.reveal', {
+            delay: 200, distance: '30px', duration: 800, origin: 'bottom', interval: 100
+        });
+    </script>
+</body>
+</html>

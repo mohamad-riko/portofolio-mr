@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Proyek | Monitoring Mayora</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #0f172a; color: #94a3b8; }
+        .mono { font-family: 'Fira Code', monospace; }
+        .glass { background: rgba(30, 41, 59, 0.7); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .accent-border { border-left: 4px solid #f97316; }
+    </style>
+</head>
+<body class="selection:bg-orange-500/30">
+
+    <nav class="fixed w-full z-50 glass border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex justify-between items-center">
+            <a href="../projects.html" class="text-sm font-bold text-white hover:text-orange-400 transition flex items-center">
+                <i class="fas fa-chevron-left mr-2"></i> KEMBALI KE ARCHIVE
+            </a>
+            <div class="hidden md:block mono text-[10px] text-slate-500 uppercase tracking-[0.2em]">
+                System Monitoring v1.0.4
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-32 pb-20 px-6">
+        <div class="max-w-4xl mx-auto">
+            
+            <header class="mb-16 reveal">
+                <div class="flex items-center gap-3 mb-6">
+                    <span class="px-3 py-1 bg-orange-500/10 text-orange-500 text-xs font-mono rounded-full border border-orange-500/20">
+                        INDUSTRIAL AUTOMATION
+                    </span>
+                    <span class="text-slate-600 text-xs mono">ID: PRJ-2024-MYR</span>
+                </div>
+                <h1 class="text-4xl md:text-6xl font-bold text-white mb-8 leading-tight">
+                    Monitoring Produksi <br> <span class="text-orange-500 italic">PT. Mayora Tbk.</span>
+                </h1>
+                
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 py-8 border-y border-white/5">
+                    <div>
+                        <p class="text-[10px] uppercase tracking-widest mb-1 text-slate-500">Client</p>
+                        <p class="text-sm font-bold text-slate-200">PT. Mayora Tbk.</p>
+                    </div>
+                    <div>
+                        <p class="text-[10px] uppercase tracking-widest mb-1 text-slate-500">Role</p>
+                        <p class="text-sm font-bold text-slate-200">System Developer</p>
+                    </div>
+                    <div>
+                        <p class="text-[10px] uppercase tracking-widest mb-1 text-slate-500">Technology</p>
+                        <p class="text-sm font-bold text-slate-200">IoT & SCADA</p>
+                    </div>
+                    <div>
+                        <p class="text-[10px] uppercase tracking-widest mb-1 text-slate-500">Duration</p>
+                        <p class="text-sm font-bold text-slate-200">6 Months</p>
+                    </div>
+                </div>
+            </header>
+
+            <section class="mb-20 reveal">
+                <h2 class="text-xl font-bold text-white mb-8 flex items-center">
+                    <i class="fas fa-camera-retro mr-3 text-orange-500"></i> Dokumentasi Sistem
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="md:col-span-2 group relative overflow-hidden rounded-3xl border border-white/10 bg-slate-800 aspect-video md:aspect-[21/9]">
+                        <img src="project/mayora/1.jpeg" alt="Dashboard Monitoring Mayora" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        <div class="absolute bottom-0 inset-x-0 p-6 bg-gradient-to-t from-slate-900 to-transparent">
+                            <p class="text-sm text-white font-medium uppercase tracking-wider">Main Dashboard Interface</p>
+                            <p class="text-xs text-white/60 italic">Visualisasi data real-time untuk pemantauan lini produksi.</p>
+                        </div>
+                    </div>
+
+                    <div class="group relative overflow-hidden rounded-2xl border border-white/10 bg-slate-800 aspect-video">
+                        <img src="project/mayora/2.jpeg" alt="Hardware Integration" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        <div class="absolute bottom-0 inset-x-0 p-4 bg-gradient-to-t from-slate-900 to-transparent">
+                            <p class="text-xs text-white/70 italic">Integrasi Sensor & PLC ke Hub Server</p>
+                        </div>
+                    </div>
+
+                    <div class="group relative overflow-hidden rounded-2xl border border-white/10 bg-slate-800 aspect-video">
+                        <img src="project/mayora/3.jpeg" alt="System Testing" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        <div class="absolute bottom-0 inset-x-0 p-4 bg-gradient-to-t from-slate-900 to-transparent">
+                            <p class="text-xs text-white/70 italic">Uji Coba Lapangan & Kalibrasi Data</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mb-20 space-y-12 reveal">
+                <div class="accent-border pl-6">
+                    <h3 class="text-2xl font-bold text-white mb-4">Deskripsi Proyek</h3>
+                    <p class="leading-relaxed text-slate-400">
+                        Proyek ini bertujuan untuk mendigitalisasi pemantauan hasil produksi di lini manufaktur. Sistem bekerja dengan mengambil data langsung dari mesin produksi (PLC) menggunakan protokol komunikasi industri, kemudian mengolahnya secara real-time untuk ditampilkan kepada tim operasional dan manajemen melalui dashboard web.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-2xl font-bold text-white mb-6">Fitur Utama</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-4">
+                            <div class="w-6 h-6 rounded bg-orange-500/20 flex items-center justify-center text-orange-500 mt-1">
+                                <i class="fas fa-check text-[10px]"></i>
+                            </div>
+                            <p class="text-sm"><strong class="text-slate-200">Real-time Throughput:</strong> Menampilkan jumlah output produksi per menit/jam tanpa delay.</p>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="w-6 h-6 rounded bg-orange-500/20 flex items-center justify-center text-orange-500 mt-1">
+                                <i class="fas fa-check text-[10px]"></i>
+                            </div>
+                            <p class="text-sm"><strong class="text-slate-200">Downtime Analysis:</strong> Mencatat secara otomatis kapan mesin berhenti dan memberikan laporan durasi gangguan.</p>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="w-6 h-6 rounded bg-orange-500/20 flex items-center justify-center text-orange-500 mt-1">
+                                <i class="fas fa-check text-[10px]"></i>
+                            </div>
+                            <p class="text-sm"><strong class="text-slate-200">Remote Monitoring:</strong> Dashboard dapat diakses melalui jaringan lokal kantor oleh pihak berwenang.</p>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="reveal">
+                <h3 class="text-2xl font-bold text-white mb-8">Tech Stack & Tools</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="p-6 glass rounded-2xl border-white/5">
+                        <div class="flex items-center gap-4 mb-4">
+                            <i class="fab fa-python text-2xl text-blue-400"></i>
+                            <h4 class="font-bold text-white">Python (Backend)</h4>
+                        </div>
+                        <p class="text-xs leading-relaxed text-slate-400">Digunakan sebagai otak sistem untuk mengolah data mentah dari protokol industri menjadi format JSON siap saji.</p>
+                    </div>
+                    <div class="p-6 glass rounded-2xl border-white/5">
+                        <div class="flex items-center gap-4 mb-4">
+                            <i class="fas fa-database text-2xl text-emerald-400"></i>
+                            <h4 class="font-bold text-white">MariaDB</h4>
+                        </div>
+                        <p class="text-xs leading-relaxed text-slate-400">Penyimpanan database relasional untuk menyimpan history log produksi selama berbulan-bulan.</p>
+                    </div>
+                    <div class="p-6 glass rounded-2xl border-white/5">
+                        <div class="flex items-center gap-4 mb-4">
+                            <i class="fas fa-network-wired text-2xl text-orange-400"></i>
+                            <h4 class="font-bold text-white">MQTT & Modbus</h4>
+                        </div>
+                        <p class="text-xs leading-relaxed text-slate-400">Protokol komunikasi utama untuk menjembatani perangkat keras sensor dengan perangkat lunak server.</p>
+                    </div>
+                    <div class="p-6 glass rounded-2xl border-white/5">
+                        <div class="flex items-center gap-4 mb-4">
+                            <i class="fab fa-html5 text-2xl text-orange-600"></i>
+                            <h4 class="font-bold text-white">Frontend Web</h4>
+                        </div>
+                        <p class="text-xs leading-relaxed text-slate-400">Membangun antarmuka monitoring menggunakan HTML, CSS modern (Tailwind), dan JavaScript untuk grafik dinamis.</p>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="py-16 border-t border-white/5 text-center">
+        <p class="text-xs mono text-slate-600 uppercase tracking-widest mb-4 italic">
+            &copy; 2026 Mohamad Riko. Case Study - Industrial Automation.
+        </p>
+        <div class="flex justify-center gap-6 text-slate-500">
+            <a href="#" class="hover:text-white transition"><i class="fab fa-github"></i></a>
+            <a href="#" class="hover:text-white transition"><i class="fab fa-linkedin"></i></a>
+        </div>
+    </footer>
+
+    <script>
+        ScrollReveal().reveal('.reveal', {
+            delay: 200,
+            distance: '30px',
+            duration: 800,
+            origin: 'bottom',
+            interval: 100
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>In Development | Nusa Indah Florist System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="https://unpkg.com/scrollreveal"></script>
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap');
+        
+        body { 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+            background-color: #0f172a; 
+            color: #cbd5e1;
+            overflow-x: hidden;
+        }
+
+        .serif { font-family: 'Cormorant Garamond', serif; }
+
+        .glass-floral { 
+            background: rgba(244, 114, 182, 0.03); 
+            backdrop-filter: blur(15px); 
+            border: 1px solid rgba(244, 114, 182, 0.1); 
+        }
+
+        /* Animasi Mengembang Lembut */
+        .bloom-effect {
+            animation: bloom 4s ease-in-out infinite;
+        }
+
+        @keyframes bloom {
+            0%, 100% { transform: scale(1); opacity: 0.8; }
+            50% { transform: scale(1.1); opacity: 1; }
+        }
+
+        /* Progress Bar Bertekstur */
+        .progress-floral {
+            background: linear-gradient(90deg, #f472b6 0%, #fb923c 100%);
+            box-shadow: 0 0 20px rgba(244, 114, 182, 0.3);
+        }
+
+        .text-floral-gradient {
+            background: linear-gradient(to right, #fbcfe8, #f472b6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Floating Flower Petals Effect */
+        .petal {
+            position: absolute;
+            pointer-events: none;
+            z-index: 1;
+            animation: fall 10s linear infinite;
+        }
+
+        @keyframes fall {
+            0% { transform: translateY(-10vh) rotate(0deg); opacity: 0; }
+            10% { opacity: 0.5; }
+            90% { opacity: 0.5; }
+            100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+        }
+    </style>
+</head>
+<body class="selection:bg-pink-500/30">
+
+    <div class="fixed inset-0 overflow-hidden pointer-events-none">
+        <i class="fas fa-leaf petal text-pink-500/10 text-xl" style="left: 10%; animation-delay: 0s;"></i>
+        <i class="fas fa-fan petal text-pink-400/5 text-lg" style="left: 40%; animation-delay: 3s;"></i>
+        <i class="fas fa-leaf petal text-rose-500/10 text-xl" style="left: 70%; animation-delay: 6s;"></i>
+    </div>
+
+    <nav class="fixed w-full z-50 px-6 py-6">
+        <div class="max-w-6xl mx-auto glass-floral rounded-3xl px-8 h-16 flex justify-between items-center">
+            <a href="../projects.html" class="text-sm font-bold text-white hover:text-pink-300 transition flex items-center">
+                <i class="fas fa-arrow-left mr-3"></i> KEMBALI
+            </a>
+            <div class="font-mono text-[10px] text-pink-400/80 tracking-[0.2em] uppercase">
+                Florist Commerce System v0.7
+            </div>
+        </div>
+    </nav>
+
+    <main class="relative z-10 pt-40 pb-20 px-6">
+        <div class="max-w-5xl mx-auto">
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+                <div class="reveal-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-pink-500/20 bg-pink-500/5 text-pink-300 text-[10px] font-bold tracking-widest mb-8 uppercase">
+                        <span class="w-2 h-2 bg-pink-500 rounded-full animate-ping"></span>
+                        Creative Industry
+                    </div>
+                    <h1 class="serif text-6xl md:text-8xl text-white mb-6 leading-tight">
+                        Nusa Indah <br> <span class="text-floral-gradient italic">Florist</span>
+                    </h1>
+                    <p class="text-slate-400 text-lg mb-10 leading-relaxed font-light">
+                        Digitalisasi toko bunga legendaris. Kami mengembangkan platform katalog interaktif untuk pemesanan hand bouquet custom dan bunga papan ucapan dengan sistem manajemen pengiriman terjadwal.
+                    </p>
+
+                    <div class="space-y-4 mb-12">
+                        <div class="flex justify-between items-end">
+                            <span class="text-xs font-bold text-slate-300 uppercase tracking-widest">Catalog & Order System</span>
+                            <span class="text-sm font-serif italic text-pink-400">70% Processed</span>
+                        </div>
+                        <div class="h-1.5 w-full bg-white/5 rounded-full overflow-hidden">
+                            <div class="h-full progress-floral w-[70%] rounded-full"></div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap gap-4">
+                        <div class="flex items-center gap-3 px-5 py-3 glass-floral rounded-2xl">
+                            <i class="fas fa-shopping-basket text-pink-400"></i>
+                            <span class="text-[11px] font-bold text-slate-300 uppercase">Order Management</span>
+                        </div>
+                        <div class="flex items-center gap-3 px-5 py-3 glass-floral rounded-2xl">
+                            <i class="fas fa-images text-pink-400"></i>
+                            <span class="text-[11px] font-bold text-slate-300 uppercase">Gallery Catalog</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative reveal-right flex justify-center">
+                    <div class="relative w-72 h-72 md:w-96 md:h-96">
+                        <div class="absolute inset-0 bg-pink-500/10 blur-[80px] rounded-full bloom-effect"></div>
+                        
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="w-60 h-60 md:w-80 md:h-80 glass-floral rounded-[3rem] rotate-6 flex items-center justify-center relative overflow-hidden">
+                                <i class="fas fa-spa text-7xl md:text-9xl text-pink-500/20 absolute"></i>
+                                <i class="fas fa-certificate text-5xl md:text-7xl text-pink-400/40 bloom-effect"></i>
+                                
+                                <div class="absolute bottom-6 right-6 p-4 glass-floral rounded-2xl">
+                                    <i class="fas fa-heart text-rose-400 animate-pulse"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-32 grid grid-cols-1 md:grid-cols-3 gap-8 reveal-bottom">
+                <div class="group p-8 glass-floral rounded-[2rem] hover:bg-pink-500/5 transition duration-500">
+                    <h3 class="serif text-2xl text-white mb-4 italic">Custom Bouquet</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed">Fitur pemilihan jenis bunga dan warna pita secara kustom untuk bucket tangan yang lebih personal.</p>
+                </div>
+                <div class="group p-8 glass-floral rounded-[2rem] hover:bg-pink-500/5 transition duration-500">
+                    <h3 class="serif text-2xl text-white mb-4 italic">Papan Ucapan AI</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed">Generator kata-kata ucapan otomatis untuk bunga papan pernikahan, duka cita, atau peresmian.</p>
+                </div>
+                <div class="group p-8 glass-floral rounded-[2rem] hover:bg-pink-500/5 transition duration-500">
+                    <h3 class="serif text-2xl text-white mb-4 italic">Local Delivery</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed">Sistem pelacakan kurir khusus toko untuk memastikan bunga sampai dalam kondisi segar.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="py-16 border-t border-white/5 text-center">
+        <p class="font-mono text-[9px] text-slate-600 uppercase tracking-[0.4em]">
+            Blooming Digital Excellence &bull; Nusa Indah &copy; 2026
+        </p>
+    </footer>
+
+    <script>
+        ScrollReveal().reveal('.reveal-left', { delay: 200, distance: '60px', duration: 1000, origin: 'left' });
+        ScrollReveal().reveal('.reveal-right', { delay: 400, distance: '60px', duration: 1000, origin: 'right' });
+        ScrollReveal().reveal('.reveal-bottom', { delay: 600, distance: '40px', duration: 1000, origin: 'bottom', interval: 200 });
+    </script>
+</body>
+</html>

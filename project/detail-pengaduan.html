@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>In Development | Sistem Pengaduan Masyarakat</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="https://unpkg.com/scrollreveal"></script>
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap');
+        
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: #0f172a; 
+            color: #94a3b8;
+            overflow-x: hidden;
+        }
+
+        .glass { 
+            background: rgba(30, 41, 59, 0.7); 
+            backdrop-filter: blur(12px); 
+            border: 1px solid rgba(255, 255, 255, 0.1); 
+        }
+
+        /* Animasi Gear Berputar */
+        .spin-slow {
+            animation: spin 8s linear infinite;
+        }
+
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        /* Animasi Pulse untuk Aksen */
+        .animate-pulse-slow {
+            animation: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 0.1; }
+        }
+
+        /* Floating Animation */
+        .floating {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .text-gradient {
+            background: linear-gradient(to right, #60a5fa, #34d399);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="selection:bg-blue-500/30">
+
+    <div class="fixed inset-0 z-0 overflow-hidden pointer-events-none">
+        <div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-blue-500/10 rounded-full blur-[120px] animate-pulse-slow"></div>
+        <div class="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-emerald-500/10 rounded-full blur-[120px] animate-pulse-slow"></div>
+    </div>
+
+    <nav class="fixed w-full z-50 glass border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex justify-between items-center">
+            <a href="../projects.html" class="text-sm font-bold text-white hover:text-blue-400 transition flex items-center">
+                <i class="fas fa-chevron-left mr-2"></i> KEMBALI
+            </a>
+            <div class="hidden md:block font-mono text-[10px] text-slate-500 uppercase tracking-[0.2em]">
+                Project Status: In-Progress
+            </div>
+        </div>
+    </nav>
+
+    <main class="relative z-10 pt-40 pb-20 px-6 min-h-screen flex flex-col items-center justify-center">
+        <div class="max-w-4xl mx-auto text-center">
+            
+            <div class="relative inline-block mb-12 reveal">
+                <i class="fas fa-cog text-7xl md:text-9xl text-slate-800 spin-slow"></i>
+                <i class="fas fa-tools absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-4xl md:text-5xl text-blue-500 floating"></i>
+            </div>
+
+            <header class="mb-12 reveal">
+                <div class="flex justify-center items-center gap-3 mb-6">
+                    <span class="px-3 py-1 bg-blue-500/10 text-blue-400 text-xs font-mono rounded-full border border-blue-500/20">
+                        UNDER DEVELOPMENT
+                    </span>
+                </div>
+                <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight">
+                    Sistem Pengaduan <br> <span class="text-gradient italic">Masyarakat Digital</span>
+                </h1>
+                <p class="text-slate-400 max-w-2xl mx-auto leading-relaxed">
+                    Kami sedang merancang platform transparansi publik yang revolusioner. 
+                    Sistem ini akan memungkinkan warga untuk melaporkan keluhan secara real-time dengan integrasi peta digital dan pelacakan status otomatis.
+                </p>
+            </header>
+
+            <div class="max-w-md mx-auto mb-16 reveal">
+                <div class="flex justify-between mb-2 font-mono text-[10px] uppercase tracking-widest">
+                    <span class="text-blue-400">Development Progress</span>
+                    <span class="text-white">65%</span>
+                </div>
+                <div class="w-full h-2 bg-slate-800 rounded-full overflow-hidden border border-white/5">
+                    <div class="h-full bg-gradient-to-right from-blue-600 to-emerald-400 w-[65%] rounded-full shadow-[0_0_15px_rgba(59,130,246,0.5)]"></div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-left reveal">
+                <div class="p-6 glass rounded-2xl border-white/5 transition-transform hover:-translate-y-2">
+                    <i class="fas fa-bolt text-blue-500 mb-4 text-xl"></i>
+                    <h3 class="text-white font-bold mb-2">Instant Reporting</h3>
+                    <p class="text-xs text-slate-500">Kirim laporan hanya dengan beberapa klik melalui mobile atau web.</p>
+                </div>
+                <div class="p-6 glass rounded-2xl border-white/5 transition-transform hover:-translate-y-2">
+                    <i class="fas fa-map-marked-alt text-emerald-500 mb-4 text-xl"></i>
+                    <h3 class="text-white font-bold mb-2">Geo-Tagging</h3>
+                    <p class="text-xs text-slate-500">Lokasi kejadian akan terdeteksi otomatis untuk memudahkan petugas.</p>
+                </div>
+                <div class="p-6 glass rounded-2xl border-white/5 transition-transform hover:-translate-y-2">
+                    <i class="fas fa-shield-check text-purple-500 mb-4 text-xl"></i>
+                    <h3 class="text-white font-bold mb-2">Safe & Anonim</h3>
+                    <p class="text-xs text-slate-500">Keamanan data pelapor dijamin dengan enkripsi end-to-end.</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="relative z-10 py-16 border-t border-white/5 text-center">
+        <p class="text-[10px] font-mono text-slate-600 uppercase tracking-widest mb-4 italic">
+            &copy; 2026 Mohamad Riko. Bangun Lebih Baik, Lapor Lebih Cepat.
+        </p>
+    </footer>
+
+    <script>
+        // Inisialisasi ScrollReveal
+        ScrollReveal().reveal('.reveal', {
+            delay: 300,
+            distance: '50px',
+            duration: 1000,
+            origin: 'bottom',
+            interval: 200
+        });
+    </script>
+</body>
+</html>

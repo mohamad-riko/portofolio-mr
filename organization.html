@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organization & Experience | Mohamad Riko</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #0f172a; color: #94a3b8; overflow-x: hidden; }
+        .mono { font-family: 'Fira Code', monospace; }
+        .glass { background: rgba(30, 41, 59, 0.7); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        
+        /* Dropdown Logic */
+        .tupoksi-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s cubic-bezier(0, 1, 0, 1);
+        }
+        .item-active .tupoksi-content {
+            max-height: 600px; 
+            transition: max-height 0.6s cubic-bezier(1, 0, 1, 0);
+        }
+        .chevron-icon { transition: transform 0.3s ease; }
+        .item-active .chevron-icon { transform: rotate(180deg); color: #3b82f6; }
+
+        .tupoksi-list li { display: flex; gap: 8px; margin-bottom: 8px; font-size: 0.75rem; line-height: 1.25rem; }
+        .tupoksi-list i { color: #3b82f6; margin-top: 4px; font-size: 0.6rem; }
+        .card-hover { transition: all 0.3s ease; cursor: pointer; }
+        .card-hover:hover { border-color: rgba(59, 130, 246, 0.4); background: rgba(30, 41, 59, 0.9); }
+
+        /* Mobile Menu Animation */
+        #mobile-menu {
+            transition: transform 0.3s ease-in-out;
+            transform: translateX(100%);
+        }
+        #mobile-menu.active {
+            transform: translateX(0);
+        }
+    </style>
+</head>
+<body class="selection:bg-blue-500/30">
+
+    <nav class="fixed w-full z-[100] border-b border-white/5 glass">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold tracking-tighter text-white italic z-[110]">
+                MOHAMAD<span class="text-blue-500">.RIKO</span>
+            </a>
+            
+            <div class="hidden md:flex items-center space-x-10 text-sm font-medium tracking-wide">
+                <a href="index.html" class="hover:text-blue-400 transition-colors">HOME</a>
+                <a href="about.html" class="hover:text-blue-400 transition-colors">ABOUT</a>
+                <a href="experience.html" class="hover:text-blue-400 transition-colors">EXPERIENCE</a>        
+                <a href="organization.html" class="text-blue-400 font-bold border-b-2 border-blue-500 pb-1">ORGANIZATION</a>
+                <a href="projects.html" class="hover:text-blue-400 transition-colors">PROJECTS</a>
+                <a href="contact.html" class="px-5 py-2.5 border border-blue-500/50 text-blue-400 rounded-md hover:bg-blue-500 hover:text-white transition-all duration-300">CONTACT</a>
+            </div>
+
+            <button id="menu-toggle" class="md:hidden text-white text-2xl z-[110] focus:outline-none">
+                <i class="fas fa-bars" id="menu-icon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <div id="mobile-menu" class="fixed inset-0 bg-[#0f172a] z-[90] flex flex-col justify-center items-center md:hidden">
+        <div class="flex flex-col space-y-8 text-center">
+            <a href="index.html" class="text-2xl font-bold text-white">Home</a>
+            <a href="about.html" class="text-2xl font-bold text-white">About</a>
+            <a href="experience.html" class="text-2xl font-bold text-white">Experience</a>
+            <a href="organization.html" class="text-2xl font-bold text-blue-500">Organization</a>
+            <a href="projects.html" class="text-2xl font-bold text-white">Projects</a>
+            <a href="contact.html" class="text-2xl font-bold text-blue-400">Contact</a>
+        </div>
+    </div>
+
+    <main class="pt-32 pb-20 px-6">
+        <div class="max-w-5xl mx-auto">
+            
+            <header class="mb-16 reveal text-center md:text-left">
+                <h1 class="text-4xl md:text-5xl font-bold text-white mb-4 italic">Leadership <span class="text-blue-500">& Impact</span></h1>
+                <p class="text-base md:text-lg text-slate-400">Klik pada kartu organisasi untuk melihat Tugas Pokok dan Fungsi (Tupoksi).</p>
+            </header>
+
+            <div class="space-y-12 relative before:absolute before:inset-0 before:ml-5 md:before:mx-auto before:h-full before:w-0.5 before:bg-slate-800">
+                
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group reveal">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-blue-500 bg-slate-900 text-blue-500 shadow-[0_0_15px_rgba(59,130,246,0.3)] shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[45%] p-6 glass rounded-2xl border-l-4 border-blue-500 card-hover accordion-item" onclick="toggleAccordion(this)">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <span class="mono text-[10px] text-blue-400 mb-1 block">2023 - 2025</span>
+                                <h3 class="font-bold text-white text-base md:text-lg uppercase tracking-tight">Bursa Kerja Khusus (BKK)</h3>
+                                <p class="text-[10px] md:text-[11px] font-medium text-slate-400 italic">Sekretaris & Informasi Kerjasama</p>
+                            </div>
+                            <i class="fas fa-chevron-down chevron-icon text-slate-600 mt-2"></i>
+                        </div>
+                        <div class="tupoksi-content">
+                            <div class="pt-6 mt-4 border-t border-white/5">
+                                <h4 class="text-[10px] font-bold text-blue-400 uppercase tracking-widest mb-3">Tupoksi Utama:</h4>
+                                <ul class="tupoksi-list">
+                                    <li><i class="fas fa-check-circle"></i> <span>Mengelola administrasi data alumni dan sinkronisasi dengan database pencari kerja.</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span>Membangun kemitraan strategis dengan HRD di berbagai sektor industri.</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span>Menyusun laporan keterserapan lulusan ke dunia usaha secara periodik.</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group reveal">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-emerald-500 bg-slate-900 text-emerald-500 shadow-[0_0_15px_rgba(16,185,129,0.3)] shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[45%] p-6 glass rounded-2xl border-l-4 border-emerald-500 card-hover accordion-item" onclick="toggleAccordion(this)">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <span class="mono text-[10px] text-emerald-400 mb-1 block">2024 - 2025</span>
+                                <h3 class="font-bold text-white text-base md:text-lg uppercase tracking-tight">OSIS SMK Nasional Indramayu</h3>
+                                <p class="text-[10px] md:text-[11px] font-medium text-slate-400 italic">Pembina</p>
+                            </div>
+                            <i class="fas fa-chevron-down chevron-icon text-slate-600 mt-2"></i>
+                        </div>
+                        <div class="tupoksi-content">
+                            <div class="pt-6 mt-4 border-t border-white/5">
+                                <h4 class="text-[10px] font-bold text-emerald-400 uppercase tracking-widest mb-3">Tupoksi Utama:</h4>
+                                <ul class="tupoksi-list">
+                                    <li><i class="fas fa-check-circle"></i> <span>Mengarahkan visi organisasi siswa agar selaras dengan kebijakan sekolah.</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span>Melakukan pembinaan karakter kepemimpinan bagi jajaran pengurus.</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span>Mengevaluasi laporan kegiatan dan efektivitas anggaran program kesiswaan.</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group reveal">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-purple-500 bg-slate-900 text-purple-500 shadow-[0_0_15px_rgba(168,85,247,0.3)] shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <i class="fas fa-globe-asia"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[45%] p-6 glass rounded-2xl border-l-4 border-purple-500 card-hover accordion-item" onclick="toggleAccordion(this)">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <span class="mono text-[10px] text-purple-400 mb-1 block">2021 - 2022</span>
+                                <h3 class="font-bold text-white text-base md:text-lg uppercase tracking-tight">Bidikmisi Wilayah IV Jabar</h3>
+                                <p class="text-[10px] md:text-[11px] font-medium text-slate-400 italic">Kepala Departemen Sosial</p>
+                            </div>
+                            <i class="fas fa-chevron-down chevron-icon text-slate-600 mt-2"></i>
+                        </div>
+                        <div class="tupoksi-content">
+                            <div class="pt-6 mt-4 border-t border-white/5">
+                                <h4 class="text-[10px] font-bold text-purple-400 uppercase tracking-widest mb-3">Tupoksi Utama:</h4>
+                                <ul class="tupoksi-list">
+                                    <li><i class="fas fa-check-circle"></i> <span>Mengelola koordinasi kegiatan sosial mahasiswa di tingkat regional.</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span>Merancang program aksi kemanusiaan dan bakti sosial masyarakat.</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span>Menjalin komunikasi lintas kampus penerima beasiswa di wilayah Jawa Barat.</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group reveal">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-orange-500 bg-slate-900 text-orange-500 shadow-[0_0_15px_rgba(249,115,22,0.3)] shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[45%] p-6 glass rounded-2xl border-l-4 border-orange-500 card-hover accordion-item" onclick="toggleAccordion(this)">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <span class="mono text-[10px] text-orange-400 mb-1 block">2019 - 2021</span>
+                                <h3 class="font-bold text-white text-base md:text-lg uppercase tracking-tight leading-tight">Forum Bidikmisi Polindra</h3>
+                                <p class="text-[10px] md:text-[11px] font-medium text-slate-400 italic">Ketua Umum & Dewan Penasehat</p>
+                            </div>
+                            <i class="fas fa-chevron-down chevron-icon text-slate-600 mt-2"></i>
+                        </div>
+                        <div class="tupoksi-content">
+                            <div class="pt-6 mt-4 border-t border-white/5">
+                                <h4 class="text-[10px] font-bold text-orange-400 uppercase tracking-widest mb-3">Tupoksi Utama:</h4>
+                                <ul class="tupoksi-list">
+                                    <li><i class="fas fa-check-circle"></i> <span>Penanggung jawab utama seluruh program kerja dan kebijakan organisasi.</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span>Mengkonsolidasikan internal pengurus untuk mencapai target kinerja forum.</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span>Memberikan supervisi dan evaluasi strategis bagi regenerasi kepengurusan.</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group reveal">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-red-500 bg-slate-900 text-red-500 shadow-[0_0_15px_rgba(239,68,68,0.3)] shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <i class="fas fa-landmark"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[45%] p-6 glass rounded-2xl border-l-4 border-red-500 card-hover accordion-item" onclick="toggleAccordion(this)">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <span class="mono text-[10px] text-red-400 mb-1 block">2019 - 2020</span>
+                                <h3 class="font-bold text-white text-base md:text-lg uppercase tracking-tight">BEM Polindra</h3>
+                                <p class="text-[10px] md:text-[11px] font-medium text-slate-400 italic">Staff Kementerian Dalam Negeri</p>
+                            </div>
+                            <i class="fas fa-chevron-down chevron-icon text-slate-600 mt-2"></i>
+                        </div>
+                        <div class="tupoksi-content">
+                            <div class="pt-6 mt-4 border-t border-white/5">
+                                <h4 class="text-[10px] font-bold text-red-400 uppercase tracking-widest mb-3">Tupoksi Utama:</h4>
+                                <ul class="tupoksi-list">
+                                    <li><i class="fas fa-check-circle"></i> <span>Menjembatani aspirasi mahasiswa dari berbagai jurusan ke manajemen kampus.</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span>Mengelola hubungan koordinasi antar Organisasi Mahasiswa (Ormawa) internal.</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span>Membantu pelaksanaan agenda besar kampus yang berfokus pada kesejahteraan mahasiswa.</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group reveal">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-cyan-500 bg-slate-900 text-cyan-500 shadow-[0_0_15px_rgba(6,182,212,0.3)] shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <i class="fas fa-id-badge"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[45%] p-6 glass rounded-2xl border-l-4 border-cyan-500 card-hover accordion-item" onclick="toggleAccordion(this)">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <span class="mono text-[10px] text-cyan-400 mb-1 block">2019 - 2021</span>
+                                <h3 class="font-bold text-white text-base md:text-lg uppercase tracking-tight">SATMA ORPEM</h3>
+                                <p class="text-[10px] md:text-[11px] font-medium text-slate-400 italic">Ketua Komisariat Diplomat</p>
+                            </div>
+                            <i class="fas fa-chevron-down chevron-icon text-slate-600 mt-2"></i>
+                        </div>
+                        <div class="tupoksi-content">
+                            <div class="pt-6 mt-4 border-t border-white/5">
+                                <h4 class="text-[10px] font-bold text-cyan-400 uppercase tracking-widest mb-3">Tupoksi Utama:</h4>
+                                <ul class="tupoksi-list">
+                                    <li><i class="fas fa-check-circle"></i> <span>Memimpin pergerakan pelajar dan mahasiswa di tingkat komisariat.</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span>Membangun jejaring sosial dan politik di lingkungan kepemudaan daerah.</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span>Melakukan kaderisasi dan diskusi rutin mengenai isu-isu kedaerahan.</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group reveal">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-slate-400 bg-slate-900 text-slate-400 shadow-[0_0_15px_rgba(148,163,184,0.3)] shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <i class="fas fa-code-branch"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[45%] p-6 glass rounded-2xl border-l-4 border-slate-400 card-hover accordion-item" onclick="toggleAccordion(this)">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <span class="mono text-[10px] text-slate-400 mb-1 block">2019 - 2020</span>
+                                <h3 class="font-bold text-white text-base md:text-lg uppercase tracking-tight leading-tight">HM Teknik Informatika</h3>
+                                <p class="text-[10px] md:text-[11px] font-medium text-slate-400 italic">Anggota Divisi Keakraban</p>
+                            </div>
+                            <i class="fas fa-chevron-down chevron-icon text-slate-600 mt-2"></i>
+                        </div>
+                        <div class="tupoksi-content">
+                            <div class="pt-6 mt-4 border-t border-white/5">
+                                <h4 class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-3">Tupoksi Utama:</h4>
+                                <ul class="tupoksi-list">
+                                    <li><i class="fas fa-check-circle"></i> <span>Menjalankan inisiatif kegiatan untuk mempererat relasi antar angkatan.</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span>Mendukung penyelenggaraan event tahunan jurusan Informatika.</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span>Berpartisipasi aktif dalam forum diskusi teknis dan sosial internal himpunan.</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="py-12 border-t border-white/5 text-center px-6">
+        <div class="flex justify-center space-x-8 mb-6 text-xl">
+            <a href="#" class="hover:text-blue-400 transition"><i class="fab fa-github"></i></a>
+            <a href="#" class="hover:text-blue-400 transition"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="hover:text-blue-400 transition"><i class="fab fa-instagram"></i></a>
+        </div>
+        <p class="text-slate-500 text-[10px] md:text-sm italic uppercase tracking-widest">
+            &copy; 2026 Mohamad Riko Portfolio. Built with <span class="text-blue-500 font-bold">Tailwind CSS</span>.
+        </p>
+    </footer>
+
+    <script>
+        // Hamburger Menu Logic
+        const btn = document.getElementById('menu-toggle');
+        const menu = document.getElementById('mobile-menu');
+        const icon = document.getElementById('menu-icon');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('active');
+            icon.classList.toggle('fa-bars');
+            icon.classList.toggle('fa-times');
+            
+            if(menu.classList.contains('active')) {
+                document.body.style.overflow = 'hidden';
+            } else {
+                document.body.style.overflow = 'auto';
+            }
+        });
+
+        // Close menu when link clicked
+        const links = document.querySelectorAll('#mobile-menu a');
+        links.forEach(l => {
+            l.addEventListener('click', () => {
+                menu.classList.remove('active');
+                icon.classList.replace('fa-times', 'fa-bars');
+                document.body.style.overflow = 'auto';
+            });
+        });
+
+        function toggleAccordion(element) {
+            // Uncomment to close others when one opens
+            // document.querySelectorAll('.accordion-item').forEach(item => { if(item !== element) item.classList.remove('item-active'); });
+            element.classList.toggle('item-active');
+        }
+
+        ScrollReveal().reveal('.reveal', {
+            delay: 100,
+            distance: '20px',
+            duration: 800,
+            origin: 'bottom',
+            interval: 150
+        });
+    </script>
+</body>
+</html>

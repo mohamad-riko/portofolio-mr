@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohamad Riko | Portfolio Software Developer & Educator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="https://unpkg.com/scrollreveal"></script>
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap');
+        
+        :root {
+            --bg-dark: #0f172a;
+            --accent: #3b82f6;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-dark);
+        }
+
+        .mono { font-family: 'Fira Code', monospace; }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #1e293b; }
+        ::-webkit-scrollbar-thumb { background: #334155; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #3b82f6; }
+
+        /* Glassmorphism Effect */
+        .glass {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .project-card:hover .project-icon {
+            transform: translateY(-10px);
+            color: #60a5fa;
+        }
+    </style>
+</head>
+<body class="text-slate-300 selection:bg-blue-500/30 selection:text-blue-200">
+
+    <div id="mobile-menu" class="fixed inset-0 z-[60] bg-slate-900/95 hidden flex-col items-center justify-center space-y-8 text-2xl font-semibold">
+        <button id="close-menu" class="absolute top-6 right-6 text-4xl">&times;</button>
+        <a href="index.html" class="mobile-link">Home</a>
+        <a href="about.html" class="mobile-link">About</a>
+        <a href="experience.html" class="mobile-link">Experience</a>
+        <a href="organization.html" class="mobile-link">Organization</a>
+        <a href="projects.html" class="mobile-link">Project</a>
+        <a href="contact.html" class="mobile-link">Kontak</a>
+    </div>
+
+    <nav class="fixed w-full z-50 border-b border-white/5 glass">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold tracking-tighter text-white italic">
+                MOHAMAD<span class="text-blue-500">.RIKO</span>
+            </a>
+            
+            <div class="hidden md:flex items-center space-x-10 text-sm font-medium tracking-wide">
+                <a href="index.html" class="text-blue-400 font-bold border-b-2 border-blue-500 pb-1">HOME</a>
+                <a href="about.html" class="hover:text-blue-400 transition-colors">ABOUT</a>
+                <a href="experience.html" class="hover:text-blue-400 transition-colors">EXPERIENCE</a>        
+                 <a href="organization.html" class="hover:text-blue-400 transition-colors">ORGANIZATION</a>
+<!--                 <a href="#skills" class="hover:text-blue-400 transition-colors">SKILLS</a>
+ -->                <a href="projects.html" class="hover:text-blue-400 transition-colors">PROJECTS</a>
+                <a href="contact.html" class="px-5 py-2.5 border border-blue-500/50 text-blue-400 rounded-md hover:bg-blue-500 hover:text-white transition-all duration-300">CONTACT</a>
+            </div>
+
+            <button id="menu-btn" class="md:hidden text-2xl text-white">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="min-h-screen flex items-center px-6 pt-20">
+            <div class="max-w-6xl mx-auto flex flex-col md:flex-row gap-12 items-center">
+                <div class="relative group mx-auto md:mx-0">
+                    <div class="absolute -inset-1 bg-gradient-to-r from-blue-500 to-emerald-500 rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
+                    <div class="relative w-64 h-80 bg-slate-800 rounded-2xl overflow-hidden border border-white/10 shadow-2xl">
+                        <img src="assets/hero1.jpeg" alt="Mohamad Riko" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute bottom-0 w-full p-4 bg-gradient-to-t from-slate-900 via-slate-900/80 to-transparent text-center backdrop-blur-sm">
+                            <span class="text-xs font-mono text-blue-400">Indramayu, West Java</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex-1 text-center md:text-left">
+                    <h2 class="text-blue-500 mono text-sm mb-2 uppercase tracking-widest reveal">System.out.println("Hello World");</h2>
+                    <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 reveal">Mohamad Riko, <span class="text-slate-500 text-2xl font-normal italic">S.Pd., Gr.</span></h1>
+                    
+                    <div class="space-y-4 text-slate-400 text-lg leading-relaxed reveal">
+                        <p>
+                            Saya adalah seorang <strong class="text-white">Software Developer</strong> dan <strong class="text-white">Tenaga Pendidik</strong> di tingkat Menengah Kejuruan yang berfokus pada integrasi teknologi terkini dalam dunia pendidikan dan industri.
+                        </p>
+                        <p>
+                            Perjalanan profesional saya dimulai dengan pengalaman di <span class="text-blue-400">Dinas Komunikasi dan Informatika</span> pada bidang <strong class="text-slate-200">Persandian dan Statistik</strong>. Saya kemudian memantapkan karier sebagai <strong class="text-slate-200">Software Engineer</strong> di perusahaan <span class="text-emerald-400">Software Development & Automation</span> sebelum akhirnya mendedikasikan keahlian saya di dunia pendidikan vokasi.
+                        </p>
+                    </div>
+
+                    <div class="mt-8 flex flex-wrap gap-2 justify-center md:justify-start reveal">
+                        <span class="px-3 py-1.5 bg-blue-500/10 text-blue-300 rounded-lg text-xs border border-blue-500/20 italic">#SoftwareDevelopment</span>
+                        <span class="px-3 py-1.5 bg-emerald-500/10 text-emerald-300 rounded-lg text-xs border border-emerald-500/20 italic">#TechnicalWriting</span>
+                        <span class="px-3 py-1.5 bg-purple-500/10 text-purple-300 rounded-lg text-xs border border-purple-500/20 italic">#UIUXDesign</span>
+                        <span class="px-3 py-1.5 bg-slate-800 text-slate-300 rounded-lg text-xs border border-white/5 italic">#DataAnalysis</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-10 border-y border-white/5 bg-white/5">
+            <div class="max-w-6xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="reveal">
+                    <h3 class="text-3xl font-bold text-white mb-1">20+</h3>
+                    <p class="text-xs text-slate-500 uppercase tracking-widest mono">Projects Completed</p>
+                </div>
+                <div class="reveal" style="transition-delay: 100ms;">
+                    <h3 class="text-3xl font-bold text-white mb-1">5+</h3>
+                    <p class="text-xs text-slate-500 uppercase tracking-widest mono">Tech Stack</p>
+                </div>
+                <div class="reveal" style="transition-delay: 200ms;">
+                    <h3 class="text-3xl font-bold text-white mb-1">100%</h3>
+                    <p class="text-xs text-slate-500 uppercase tracking-widest mono">Clean Code</p>
+                </div>
+                <div class="reveal" style="transition-delay: 300ms;">
+                    <h3 class="text-3xl font-bold text-white mb-1">99%</h3>
+                    <p class="text-xs text-slate-500 uppercase tracking-widest mono">System Uptime</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="py-32 px-6">
+            <div class="max-w-6xl mx-auto">
+                <div class="mb-20 text-center md:text-left">
+                    <h2 class="text-3xl font-bold text-white flex items-center justify-center md:justify-start mb-4">
+                        <span class="text-blue-500 mono mr-4">01.</span> Tech Stack & Expertise
+                    </h2>
+                    <div class="h-1 w-20 bg-blue-500 mx-auto md:mx-0"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="p-8 glass rounded-3xl reveal border-t-4 border-blue-500/50 group hover:bg-slate-800/50 transition-all duration-500">
+                        <div class="w-12 h-12 bg-blue-500/10 rounded-xl flex items-center justify-center text-blue-400 mb-8 group-hover:scale-110 transition-transform">
+                            <i class="fas fa-layer-group text-2xl"></i>
+                        </div>
+                        <h4 class="text-lg font-bold text-white mb-6">Development</h4>
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-3">
+                                <i class="fab fa-php text-blue-500 text-xl w-6 text-center"></i>
+                                <div><p class="text-sm font-bold text-slate-200 leading-none">PHP & Laravel</p></div>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fab fa-python text-yellow-400 text-xl w-6 text-center"></i>
+                                <div><p class="text-sm font-bold text-slate-200 leading-none">Python Streamlit</p></div>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fab fa-js text-yellow-500 text-xl w-6 text-center"></i>
+                                <div><p class="text-sm font-bold text-slate-200 leading-none">JavaScript</p></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-8 glass rounded-3xl reveal border-t-4 border-emerald-500/50 group hover:bg-slate-800/50 transition-all duration-500" style="transition-delay: 100ms;">
+                        <div class="w-12 h-12 bg-emerald-500/10 rounded-xl flex items-center justify-center text-emerald-400 mb-8 group-hover:scale-110 transition-transform">
+                            <i class="fas fa-network-wired text-2xl"></i>
+                        </div>
+                        <h4 class="text-lg font-bold text-white mb-6">Infrastructure</h4>
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-microchip text-emerald-500 text-xl w-6 text-center"></i>
+                                <div><p class="text-sm font-bold text-slate-200 leading-none">Winbox (Mikrotik)</p></div>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-database text-emerald-500 text-xl w-6 text-center"></i>
+                                <div><p class="text-sm font-bold text-slate-200 leading-none">MySQL / MariaDB</p></div>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fab fa-linux text-white text-xl w-6 text-center"></i>
+                                <div><p class="text-sm font-bold text-slate-200 leading-none">Linux CLI</p></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-8 glass rounded-3xl reveal border-t-4 border-purple-500/50 group hover:bg-slate-800/50 transition-all duration-500" style="transition-delay: 200ms;">
+                        <div class="w-12 h-12 bg-purple-500/10 rounded-xl flex items-center justify-center text-purple-400 mb-8 group-hover:scale-110 transition-transform">
+                            <i class="fas fa-screwdriver-wrench text-2xl"></i>
+                        </div>
+                        <h4 class="text-lg font-bold text-white mb-6">Specialized</h4>
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-mobile-alt text-purple-500 text-xl w-6 text-center"></i>
+                                <div><p class="text-sm font-bold text-slate-200 leading-none">FW Flashing (QFIL)</p></div>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-robot text-purple-500 text-xl w-6 text-center"></i>
+                                <div><p class="text-sm font-bold text-slate-200 leading-none">Prompt Eng.</p></div>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fab fa-git-alt text-orange-500 text-xl w-6 text-center"></i>
+                                <div><p class="text-sm font-bold text-slate-200 leading-none">Git & GitHub</p></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-8 glass rounded-3xl reveal border-t-4 border-cyan-500/50 group hover:bg-slate-800/50 transition-all duration-500" style="transition-delay: 300ms;">
+                        <div class="w-12 h-12 bg-cyan-500/10 rounded-xl flex items-center justify-center text-cyan-400 mb-8 group-hover:scale-110 transition-transform">
+                            <i class="fas fa-pen-nib text-2xl"></i>
+                        </div>
+                        <h4 class="text-lg font-bold text-white mb-6">Support</h4>
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-file-invoice text-cyan-500 text-xl w-6 text-center"></i>
+                                <div><p class="text-sm font-bold text-slate-200 leading-none">Technical Writing</p></div>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-pencil-ruler text-cyan-500 text-xl w-6 text-center"></i>
+                                <div><p class="text-sm font-bold text-slate-200 leading-none">Figma / Canva</p></div>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-table text-cyan-500 text-xl w-6 text-center"></i>
+                                <div><p class="text-sm font-bold text-slate-200 leading-none">Data Entry & Analysis</p></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="py-20 px-6 bg-slate-900/30">
+            <div class="max-w-6xl mx-auto">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+                    <div>
+                        <h2 class="text-3xl font-bold text-white flex items-center mb-4">
+                            <span class="text-blue-500 mono mr-4">02.</span> Selected Projects
+                        </h2>
+                        <div class="h-1 w-20 bg-blue-500"></div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                    <div class="group project-card relative overflow-hidden rounded-3xl bg-slate-800/50 border border-white/5 reveal">
+                        <div class="p-10">
+                            <div class="flex justify-between items-center mb-6">
+                                <i class="fas fa-robot project-icon text-5xl text-blue-500 transition-all duration-300"></i>
+                                <div class="flex space-x-5 text-xl">
+                                    <a href="#" class="hover:text-blue-400 transition-colors"><i class="fab fa-github"></i></a>
+                                    <a href="#" class="hover:text-blue-400 transition-colors"><i class="fas fa-external-link-alt"></i></a>
+                                </div>
+                            </div>
+                            <h3 class="text-2xl font-bold text-white mb-4 group-hover:text-blue-400 transition">RPP Generator AI</h3>
+                            <p class="text-slate-400 leading-relaxed mb-8">
+                                Tool otomatisasi administrasi sekolah berbasis Python Streamlit. Menggunakan Gemini API untuk menyusun modul ajar secara instan sesuai kurikulum vokasi.
+                            </p>
+                            <div class="flex flex-wrap gap-3 mono text-[10px] text-blue-400 uppercase">
+                                <span class="px-2 py-1 bg-blue-500/10 rounded">#Python</span>
+                                <span class="px-2 py-1 bg-blue-500/10 rounded">#AI_Integration</span>
+                                <span class="px-2 py-1 bg-blue-500/10 rounded">#Streamlit</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="group project-card relative overflow-hidden rounded-3xl bg-slate-800/50 border border-white/5 reveal" style="transition-delay: 100ms;">
+                        <div class="p-10">
+                            <div class="flex justify-between items-center mb-6">
+                                <i class="fas fa-industry project-icon text-5xl text-orange-500 transition-all duration-300"></i>
+                                <i class="fas fa-lock text-sm text-slate-600" title="Internal Project"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-white mb-4 group-hover:text-orange-400 transition">Industrial Monitoring</h3>
+                            <p class="text-slate-400 leading-relaxed mb-8">
+                                Pengembangan sistem Monitoring Produksi untuk <strong class="text-slate-200">PT. Mayora Tbk.</strong> dan implementasi SCADA Server untuk <strong class="text-slate-200">Lazada Sorting</strong>.
+                            </p>
+                            <div class="flex flex-wrap gap-3 mono text-[10px] text-orange-400 uppercase">
+                                <span class="px-2 py-1 bg-orange-500/10 rounded">#Automation</span>
+                                <span class="px-2 py-1 bg-orange-500/10 rounded">#SCADA</span>
+                                <span class="px-2 py-1 bg-orange-500/10 rounded">#Industry_4.0</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="group project-card relative overflow-hidden rounded-3xl bg-slate-800/50 border border-white/5 reveal" style="transition-delay: 200ms;">
+                        <div class="p-10">
+                            <div class="flex justify-between items-center mb-6">
+                                <i class="fas fa-briefcase project-icon text-5xl text-emerald-500 transition-all duration-300"></i>
+                                <a href="#" class="hover:text-emerald-400 transition-colors"><i class="fas fa-link"></i></a>
+                            </div>
+                            <h3 class="text-2xl font-bold text-white mb-4 group-hover:text-emerald-400 transition">Sistem Kerja BKK SMK</h3>
+                            <p class="text-slate-400 leading-relaxed mb-8">
+                                Sistem Informasi Bursa Kerja Khusus (BKK) untuk manajemen alumni dan sinkronisasi lowongan kerja di SMK Nasional Indramayu.
+                            </p>
+                            <div class="flex flex-wrap gap-3 mono text-[10px] text-emerald-400 uppercase">
+                                <span class="px-2 py-1 bg-emerald-500/10 rounded">#PHP_Laravel</span>
+                                <span class="px-2 py-1 bg-emerald-500/10 rounded">#MySQL</span>
+                                <span class="px-2 py-1 bg-emerald-500/10 rounded">#Education_Tech</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="group project-card relative overflow-hidden rounded-3xl bg-slate-800/50 border border-white/5 reveal" style="transition-delay: 300ms;">
+                        <div class="p-10">
+                            <div class="flex justify-between items-center mb-6">
+                                <i class="fas fa-calculator project-icon text-5xl text-purple-500 transition-all duration-300"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-white mb-4 group-hover:text-purple-400 transition">SPK Fuzzy Tsukamoto</h3>
+                            <p class="text-slate-400 leading-relaxed mb-8">
+                                Sistem Pendukung Keputusan untuk penggolongan Uang Kuliah Tunggal (UKT) menggunakan logika Fuzzy metode Tsukamoto.
+                            </p>
+                            <div class="flex flex-wrap gap-3 mono text-[10px] text-purple-400 uppercase">
+                                <span class="px-2 py-1 bg-purple-500/10 rounded">#Decision_Support</span>
+                                <span class="px-2 py-1 bg-purple-500/10 rounded">#Algorithm</span>
+                                <span class="px-2 py-1 bg-purple-500/10 rounded">#Web_Dev</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-16 text-center reveal">
+                    <p class="text-slate-500 italic text-sm">
+                        Dan 10+ proyek lainnya termasuk: Sistem Antrian Klinik Dr. Jamil, SIM Pengaduan Masyarakat Lohbener, dan Company Profile SOFDEVA.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-32 px-6">
+            <div class="max-w-3xl mx-auto glass p-10 md:p-16 rounded-3xl text-center reveal">
+                <h2 class="text-blue-400 mono mb-4 italic">Ready to collaborate?</h2>
+                <h2 class="text-4xl md:text-5xl font-bold text-white mb-8">Mari Mulai Sesuatu!</h2>
+                <p class="text-slate-400 mb-12 text-lg">
+                    Saya sedang mencari tantangan baru di industri IT. Silakan kirim pesan jika Anda memiliki proyek menarik atau peluang kerja profesional.
+                </p>
+                <div class="flex flex-col md:flex-row justify-center gap-6">
+                    <a href="mailto:halo@riko.dev" class="px-10 py-4 bg-blue-600 text-white rounded-xl font-bold hover:scale-105 transition-transform">
+                        Hubungi via Email
+                    </a>
+                    <a href="https://wa.me/62xxxxxxxxxx" class="px-10 py-4 border border-emerald-500/50 text-emerald-400 rounded-xl font-bold hover:bg-emerald-500/10 transition-all">
+                        <i class="fab fa-whatsapp mr-2"></i> WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-12 border-t border-white/5 text-center">
+        <div class="flex justify-center space-x-8 mb-6 text-xl">
+            <a href="#" class="hover:text-blue-400 transition"><i class="fab fa-github"></i></a>
+            <a href="#" class="hover:text-blue-400 transition"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="hover:text-blue-400 transition"><i class="fab fa-instagram"></i></a>
+        </div>
+        <p class="text-slate-500 text-sm italic">
+            &copy; 2026 Mohamad Riko Portfolio. Built with <span class="text-blue-500 font-bold">Tailwind CSS</span>.
+        </p>
+    </footer>
+
+    <script>
+        // ScrollReveal Configuration
+        ScrollReveal().reveal('.reveal', {
+            delay: 200,
+            distance: '50px',
+            duration: 800,
+            easing: 'cubic-bezier(0.5, 0, 0, 1)',
+            interval: 100,
+            origin: 'bottom'
+        });
+
+        // Mobile Menu Logic
+        const menuBtn = document.getElementById('menu-btn');
+        const closeBtn = document.getElementById('close-menu');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.remove('hidden');
+            mobileMenu.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        });
+
+        const hideMenu = () => {
+            mobileMenu.classList.add('hidden');
+            mobileMenu.classList.remove('flex');
+            document.body.style.overflow = 'auto';
+        };
+
+        closeBtn.addEventListener('click', hideMenu);
+        mobileLinks.forEach(link => link.addEventListener('click', hideMenu));
+    </script>
+</body>
+</html>
